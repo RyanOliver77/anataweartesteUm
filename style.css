@@ -1,0 +1,118 @@
+:root {
+    --fonte-titulo: 'Cinzel', serif;
+    --fonte-corpo: 'Lato', sans-serif;
+    --preto-antracite: #1A1A1A;
+    --cinza-prata: #A6A6A6;
+    --cinza-claro: #F5F5F5;
+  }
+  
+  body {
+    font-family: var(--fonte-corpo);
+    background-color: #FFFFFF;
+    padding-top: 90px; /* Espaço extra para a navbar fixa */
+  }
+  
+  h1, h2, h3, h4, h5, h6, .section-title {
+    font-family: var(--fonte-titulo);
+  }
+  
+  /* Cores do Briefing */
+  .bg-antracite { background-color: var(--preto-antracite) !important; }
+  .text-silver { color: var(--cinza-prata) !important; }
+  .bg-light-silver { background-color: var(--cinza-claro) !important; }
+  .bg-silver { background-color: var(--cinza-prata) !important; }
+  
+  /* Navbar Customizada */
+  .navbar {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  .logo-img {
+    height: 50px; /* Altura da logo */
+    width: auto;
+    filter: brightness(0) invert(1); /* Garante que a logo fique branca/prata se for preta */
+  }
+  
+  /* Links da Navbar */
+  .navbar-nav .nav-link {
+    color: var(--cinza-prata) !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+  }
+  .navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
+    color: #FFFFFF !important;
+  }
+  
+  /* Botão do Carrinho */
+  .btn-silver-cart {
+    background: transparent;
+    border: 1px solid var(--cinza-prata);
+    color: var(--cinza-prata);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+  }
+  .btn-silver-cart:hover {
+    background: var(--cinza-prata);
+    color: var(--preto-antracite);
+  }
+  
+  /* Botões Gerais */
+  .btn-silver {
+    background-color: var(--cinza-prata);
+    color: var(--preto-antracite);
+    border: 2px solid var(--cinza-prata);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .btn-silver:hover {
+    background-color: transparent;
+    color: var(--cinza-prata);
+    border-color: var(--cinza-prata);
+  }
+  
+  /* Produtos */
+  .product-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: #FFFFFF;
+  }
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08) !important;
+  }
+  .product-img-placeholder {
+    height: 220px;
+    background-color: #F8F9FA;
+    color: #DEE2E6;
+  }
+  .btn-soldout {
+    background-color: #E9ECEF;
+    color: #ADB5BD;
+    border: 1px solid #CED4DA;
+    cursor: not-allowed;
+    font-weight: 600;
+  }
+  
+  /* Hero */
+  .hero-section {
+    height: 85vh;
+    min-height: 500px;
+    /* Fundo escuro para destacar o texto branco */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    margin-top: -90px;
+    padding-top: 90px;
+  }
+  
+  /* Toast */
+  .toast-header {
+    background-color: var(--preto-antracite) !important;
+    border-bottom: 1px solid #333;
+  }

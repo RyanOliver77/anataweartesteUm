@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANATA Wear | Moda Masculina</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <!-- 'bg-antracite' aplica a cor #1A1A1A do briefing -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-antracite fixed-top py-3">
+    <div class="container">
+      <!-- LOGO NO LADO ESQUERDO -->
+      <a class="navbar-brand p-0" href="#">
+        <!-- Certifique-se de salvar a imagem como logo-anata.png na mesma pasta -->
+        <img src="imagens/LOGOANATA.png" alt="ANATA Logo" class="logo-img">
+      </a>
+
+      <!-- Botão Toggle Mobile -->
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Conteúdo da Navbar (Links e Carrinho) -->
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center gap-lg-4">
+          <li class="nav-item"><a class="nav-link active" href="#home">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#colecao">Coleção</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          <!-- Carrinho no canto direito -->
+          <li class="nav-item ms-lg-3">
+            <button id="cart-btn" class="btn btn-silver-cart position-relative">
+              <i class="bi bi-bag"></i>
+              <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-silver">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section d-flex align-items-center">
+    <div class="container text-center text-white">
+      <h1 class="display-3 fw-bold mb-3">Estilo que Define Você</h1>
+      <p class="lead mb-4 text-silver">Moda masculina contemporânea para homens.</p>
+      <a href="#colecao" class="btn btn-silver btn-lg px-5 py-3 rounded-0">Explorar Coleção</a>
+    </div>
+  </section>
+
+  <!-- Produtos -->
+  <section id="colecao" class="py-5 bg-light-silver">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Últimos Lançamentos</h2>
+      <div class="row g-4">
+        <!-- Produto 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card product-card h-100 border-0">
+            <div class="position-relative">
+              <div class="product-img-placeholder d-flex align-items-center justify-content-center">
+                <i class="bi bi-tshirt fs-1"></i>
+              </div>
+              <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 px-3 py-2">ESGOTADO</span>
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Camiseta Premium</h5>
+              <p class="card-text text-muted">R$ 129,90</p>
+              <button class="btn btn-soldout w-100 rounded-0" data-product="Camiseta Premium Black">
+                <i class="bi bi-x-circle me-1"></i> Indisponível
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Produto 2 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card product-card h-100 border-0">
+            <div class="position-relative">
+              <div class="product-img-placeholder d-flex align-items-center justify-content-center">
+                <i class="bi bi-box fs-1"></i>
+              </div>
+              <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 px-3 py-2">ESGOTADO</span>
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Calça Cargo</h5>
+              <p class="card-text text-muted">R$ 249,90</p>
+              <button class="btn btn-soldout w-100 rounded-0" data-product="Calça Cargo Tática">
+                <i class="bi bi-x-circle me-1"></i> Indisponível
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Produto 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card product-card h-100 border-0">
+            <div class="position-relative">
+              <div class="product-img-placeholder d-flex align-items-center justify-content-center">
+                <i class="bi bi-jacket fs-1"></i>
+              </div>
+              <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 px-3 py-2">ESGOTADO</span>
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Jaqueta Corta-Vento</h5>
+              <p class="card-text text-muted">R$ 399,90</p>
+              <button class="btn btn-soldout w-100 rounded-0" data-product="Jaqueta Corta-Vento">
+                <i class="bi bi-x-circle me-1"></i> Indisponível
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Produto 4 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card product-card h-100 border-0">
+            <div class="position-relative">
+              <div class="product-img-placeholder d-flex align-items-center justify-content-center">
+                <i class="bi bi-shoe fs-1"></i>
+              </div>
+              <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 px-3 py-2">ESGOTADO</span>
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Sneaker Urban</h5>
+              <p class="card-text text-muted">R$ 349,90</p>
+              <button class="btn btn-soldout w-100 rounded-0" data-product="Sneaker Urban Silver">
+                <i class="bi bi-x-circle me-1"></i> Indisponível
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Notificação -->
+      <div class="mt-5 p-4 bg-white rounded shadow-sm text-center">
+        <h4 class="fw-bold">Avisar quando voltar?</h4>
+        <p class="text-muted mb-3">Deixe seu e-mail para receber alertas de reposição.</p>
+        <form id="notify-form" class="row justify-content-center g-2">
+          <div class="col-md-5">
+            <input type="email" class="form-control rounded-0" placeholder="seu@email.com" required>
+          </div>
+          <div class="col-md-auto">
+            <button type="submit" class="btn btn-dark w-100 rounded-0 px-4">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4 section-title">Sobre a ANATA Wear</h2>
+      <p class="lead text-muted mx-auto" style="max-width: 800px;">
+        Nascida para o homem moderno, a ANATA Wear une minimalismo, qualidade e atitude. Nossa coleção é pensada para quem busca versatilidade no dia a dia.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contato" class="bg-antracite text-silver py-5 border-top border-secondary">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4 text-center text-md-start">
+          <h5 class="text-white mb-3">ANATA Wear</h5>
+          <p class="small">© 2026 Todos os direitos reservados.</p>
+        </div>
+        <div class="col-md-4 text-center text-md-start">
+          <h6 class="text-white mb-3">Contato</h6>
+          <p class="small mb-1"><i class="bi bi-envelope me-2"></i>contato@anatawear.com.br</p>
+          <p class="small"><i class="bi bi-whatsapp me-2"></i>(11) 99999-9999</p>
+        </div>
+        <div class="col-md-4 text-center text-md-start">
+          <h6 class="text-white mb-3">Redes Sociais</h6>
+          <div class="d-flex gap-3 justify-content-center justify-content-md-start">
+            <a href="#" class="text-silver fs-4"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-silver fs-4"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-silver fs-4"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+    <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="3500">
+      <div class="toast-header bg-antracite text-white">
+        <strong class="me-auto">ANATA Wear</strong>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body" id="toast-message">Mensagem aqui.</div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
